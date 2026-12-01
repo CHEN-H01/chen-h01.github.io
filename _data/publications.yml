@@ -1,15 +1,4 @@
 main:
-  - title: "LaST1.0: A Unified Latent World-Action Model with Control-Centric SpatioTemporal Reasoning"
-    image: /assets/img/publications/last1-method.webp
-    image_width: 1440
-    image_height: 508
-    image_alt: "LaST1.0 unified latent world-action model architecture and LaST-Attention."
-    image_source: "https://arxiv.org/html/2611.23974v1/method.png"
-    image_figure: "Figure 2"
-    authors: "<strong class='author-self'>Hao Chen</strong>, Xuheng Zhang, Zhuangzhe Wu, Jiaming Liu, Shaobo Zhang, Jialin Gao, Zhonghao Yan, Di Wu, Sixiang Chen, Peng Jia, Chi-Wing Fu, Shanghang Zhang, Pheng-Ann Heng"
-    conference: "<strong class='publication-venue'>ArXiv 2026</strong>"
-    pdf: https://arxiv.org/pdf/2611.23974v1
-
   - title: "LaST0.5: A Generalist World Action Model with Interaction-Centric Latent Reasoning"
     image: /assets/img/publications/last05-method.webp
     image_width: 1375
@@ -18,34 +7,8 @@ main:
     image_source: "https://arxiv.org/html/2611.14048v1/method.png"
     image_figure: "Figure 2"
     authors: "Xuheng Zhang*, Yiming Zhang*, Jialin Gao*, <strong class='author-self'>Hao Chen*†</strong>, Jiaming Liu*†, Ji Li*, Runzhong Huang, Yinxi Wang, Chenyang Gu, Zihan Yang, Yaowei Liu, Zhonghao Yan, Ziyu Guo, Renrui Zhang, Peng Jia, Pheng-Ann Heng, Shanghang Zhang"
-    conference: "<strong class='publication-venue'>ArXiv 2026</strong>"
+    conference: "<strong class='publication-venue'>AAAI 2027</strong>"
     pdf: https://arxiv.org/pdf/2611.14048
-
-  - title: "LaST-HD: Learning Latent Physical Reasoning from Human Data for Robot Manipulation"
-    image: /assets/img/publications/last-hd-method.webp
-    image_width: 1440
-    image_height: 623
-    image_alt: "LaST-HD framework with action-conditioned world modeling and mixed-to-human training."
-    image_source: "https://arxiv.org/html/2606.23685v1/Method_V2.png"
-    image_figure: "Figure 2"
-    authors: "Jiaming Liu*†, Yinxi Wang*, Chenyang Gu*, Siyuan Qian*, Xiangju Mi*, <strong class='author-self'>Hao Chen†</strong>, Jiawei Chen, Qingpo Wuwu, Xiaoqi Li, Nuowei Han, Yiming Zhang, Xuheng Zhang, Yang Yue, Yeqing Yang, Lei Wang, Peng Jia, Hao Tang, Shanghang Zhang"
-    conference: "<strong class='publication-venue'>ArXiv 2026</strong>"
-    pdf: https://arxiv.org/pdf/2606.23685
-    code: https://siriyep.github.io/last-hd-project-page/
-    page: https://siriyep.github.io/last-hd-project-page/
-
-  - title: "Lift3D-VLA: Lifting VLA Models to 3D Geometry and Dynamics-Aware Manipulation"
-    image: /assets/img/publications/lift3d-vla-method.webp
-    image_width: 1385
-    image_height: 564
-    image_alt: "Lift3D-VLA framework with geometry-centric pretraining and temporal action modeling."
-    image_source: "https://arxiv.org/html/2607.06564v1/2_main_pipeline.png"
-    image_figure: "Figure 2"
-    authors: "Jiaming Liu*, Qingpo Wuwu*, Nuowei Han*, <strong class='author-self'>Hao Chen*</strong>, Zhuoyang Liu, Fan Fei, Yueru Jia, Chenyang Gu, Yandong Guo, Boxin Shi, Shanghang Zhang"
-    conference: "<strong class='publication-venue'>ArXiv 2026</strong>"
-    pdf: https://arxiv.org/pdf/2607.06564
-    code: https://lift3dvla.github.io/
-    page: https://lift3dvla.github.io/
 
   - title: "LaST-R1: Reinforcing Robotic Manipulation via Adaptive Physical Latent Reasoning"
     image: /assets/img/publications/last-r1-method.webp
@@ -59,7 +22,7 @@ main:
     pdf: https://arxiv.org/pdf/2604.28192
     code: https://github.com/CHEN-H01/LaST-R1
     page: https://siriyep.github.io/last-r1/
-    
+
   - title: "Look Before Acting: Enhancing Vision Foundation Representations for Vision-Language-Action Models"
     image: /assets/img/publications/deepvision-vla-method.webp
     image_width: 1440
@@ -85,7 +48,7 @@ main:
     pdf: https://arxiv.org/abs/2601.05248
     code: https://github.com/ZhuoyangLiu2005/last0
     page: https://vla-last0.github.io/
-    
+
   - title: "ManualVLA: A Unified VLA Model for Chain-of-Thought Manual Generation and Robotic Manipulation"
     image: /assets/img/publications/manualvla-method.webp
     image_width: 1385
@@ -171,3 +134,40 @@ main:
     conference: "<strong class='publication-venue'>ICCV 2023</strong>"
     pdf: https://openaccess.thecvf.com/content/ICCV2023/papers/Chen_Traj-MAE_Masked_Autoencoders_for_Trajectory_Prediction_ICCV_2023_paper.pdf
     page: https://jiazewang.com/projects/trajmae.html
+
+  - title: "LaST1.0: A Unified Latent World-Action Model with Control-Centric SpatioTemporal Reasoning"
+    image: /assets/img/publications/last1-method.webp
+    image_width: 1440
+    image_height: 508
+    image_alt: "LaST1.0 unified latent world-action model architecture and LaST-Attention."
+    image_source: "https://arxiv.org/html/2611.23974v1/method.png"
+    image_figure: "Figure 2"
+    authors: "<strong class='author-self'>Hao Chen</strong>, Xuheng Zhang, Zhuangzhe Wu, Jiaming Liu, Shaobo Zhang, Jialin Gao, Zhonghao Yan, Di Wu, Sixiang Chen, Peng Jia, Chi-Wing Fu, Shanghang Zhang, Pheng-Ann Heng"
+    conference: "<strong class='publication-venue'>ArXiv 2026</strong>"
+    pdf: https://arxiv.org/pdf/2611.23974v1
+
+  - title: "LaST-HD: Learning Latent Physical Reasoning from Human Data for Robot Manipulation"
+    image: /assets/img/publications/last-hd-method.webp
+    image_width: 1440
+    image_height: 623
+    image_alt: "LaST-HD framework with action-conditioned world modeling and mixed-to-human training."
+    image_source: "https://arxiv.org/html/2606.23685v1/Method_V2.png"
+    image_figure: "Figure 2"
+    authors: "Jiaming Liu*†, Yinxi Wang*, Chenyang Gu*, Siyuan Qian*, Xiangju Mi*, <strong class='author-self'>Hao Chen†</strong>, Jiawei Chen, Qingpo Wuwu, Xiaoqi Li, Nuowei Han, Yiming Zhang, Xuheng Zhang, Yang Yue, Yeqing Yang, Lei Wang, Peng Jia, Hao Tang, Shanghang Zhang"
+    conference: "<strong class='publication-venue'>ArXiv 2026</strong>"
+    pdf: https://arxiv.org/pdf/2606.23685
+    code: https://siriyep.github.io/last-hd-project-page/
+    page: https://siriyep.github.io/last-hd-project-page/
+
+  - title: "Lift3D-VLA: Lifting VLA Models to 3D Geometry and Dynamics-Aware Manipulation"
+    image: /assets/img/publications/lift3d-vla-method.webp
+    image_width: 1385
+    image_height: 564
+    image_alt: "Lift3D-VLA framework with geometry-centric pretraining and temporal action modeling."
+    image_source: "https://arxiv.org/html/2607.06564v1/2_main_pipeline.png"
+    image_figure: "Figure 2"
+    authors: "Jiaming Liu*, Qingpo Wuwu*, Nuowei Han*, <strong class='author-self'>Hao Chen*</strong>, Zhuoyang Liu, Fan Fei, Yueru Jia, Chenyang Gu, Yandong Guo, Boxin Shi, Shanghang Zhang"
+    conference: "<strong class='publication-venue'>ArXiv 2026</strong>"
+    pdf: https://arxiv.org/pdf/2607.06564
+    code: https://lift3dvla.github.io/
+    page: https://lift3dvla.github.io/
