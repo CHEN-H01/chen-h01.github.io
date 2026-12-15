@@ -135,6 +135,18 @@ main:
     pdf: https://openaccess.thecvf.com/content/ICCV2023/papers/Chen_Traj-MAE_Masked_Autoencoders_for_Trajectory_Prediction_ICCV_2023_paper.pdf
     page: https://jiazewang.com/projects/trajmae.html
 
+  - title: "SomaWAM: Learning How the Body Meets the World"
+    image: /assets/img/publications/somawam-teaser.webp
+    image_width: 1440
+    image_height: 594
+    image_alt: "SomaWAM teaser showing Unitree G1 humanoid tasks, torque-colored body skeletons and structured body-environment relation code."
+    image_source: "https://wang-yinxi.github.io/SomaWAM/assets/figures/teaser.jpg"
+    image_figure: "Figure 1"
+    authors: "Yinxi Wang*†, Yiming Zhang*, Jiaming Liu*†, <strong class='author-self'>Hao Chen*</strong>, Zeping Xi, Zean Xi, Yankai Shu, Peiyuan Zhi, Zihan Yang, Chenyang Gu, Sixiang Chen, Huajie Tan, Shanghang Zhang"
+    conference: "<strong class='publication-venue'>ArXiv 2026</strong>"
+    pdf: https://arxiv.org/pdf/2612.04358
+    page: https://wang-yinxi.github.io/SomaWAM/
+
   - title: "LaST1.0: A Unified Latent World-Action Model with Control-Centric SpatioTemporal Reasoning"
     image: /assets/img/publications/last1-method.webp
     image_width: 1440
