@@ -142,7 +142,7 @@ main:
     image_alt: "SomaWAM teaser showing Unitree G1 humanoid tasks, torque-colored body skeletons and structured body-environment relation code."
     image_source: "https://wang-yinxi.github.io/SomaWAM/assets/figures/teaser.jpg"
     image_figure: "Figure 1"
-    authors: "Yinxi Wang*†, Yiming Zhang*, Jiaming Liu*†, <strong class='author-self'>Hao Chen*</strong>, Zeping Xi, Zean Xi, Yankai Shu, Peiyuan Zhi, Zihan Yang, Chenyang Gu, Sixiang Chen, Huajie Tan, Shanghang Zhang"
+    authors: "Yinxi Wang*, Yiming Zhang*, Jiaming Liu*, <strong class='author-self'>Hao Chen*</strong>, Zeping Xi, Zean Xi, Yankai Shu, Peiyuan Zhi, Zihan Yang, Chenyang Gu, Sixiang Chen, Huajie Tan, Shanghang Zhang"
     conference: "<strong class='publication-venue'>ArXiv 2026</strong>"
     pdf: https://arxiv.org/pdf/2612.04358
     page: https://wang-yinxi.github.io/SomaWAM/
