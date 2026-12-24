@@ -135,6 +135,19 @@ main:
     pdf: https://openaccess.thecvf.com/content/ICCV2023/papers/Chen_Traj-MAE_Masked_Autoencoders_for_Trajectory_Prediction_ICCV_2023_paper.pdf
     page: https://jiazewang.com/projects/trajmae.html
 
+  - title: "Leaping Beyond the Teacher via Reinforced On-Policy Distillation for Robotic Manipulation"
+    image: /assets/img/publications/reopd-teaser.webp
+    image_width: 1440
+    image_height: 492
+    image_alt: "ReOPD teaser comparing reinforcement learning, on-policy distillation and stage-adaptive credit fusion, with simulation and real-world results."
+    image_source: "https://zzzyzh.github.io/reopd.github.io/assets/images/teaser.png"
+    image_figure: "Figure 1"
+    authors: "Zhonghao Yan*, <strong class='author-self'>Hao Chen*†</strong>, Nuowei Han*, Di Wu*, Xuheng Zhang, Odin Zhang, Peng Jia, Pheng-Ann Heng"
+    conference: "<strong class='publication-venue'>ArXiv 2026</strong>"
+    pdf: https://arxiv.org/pdf/2612.26675
+    code: https://github.com/zzzyzh/ReOPD
+    page: https://zzzyzh.github.io/reopd.github.io/
+
   - title: "SomaWAM: Learning How the Body Meets the World"
     image: /assets/img/publications/somawam-teaser.webp
     image_width: 1440
