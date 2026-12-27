@@ -6,14 +6,9 @@
         --pub-muted: #b3bdca;
         --pub-border: #3b4352;
         --pub-surface: #272b36;
-        --pub-button-bg: #303644;
     }
 
     .publications .publication-venue {
         color: #f0a0b4;
-    }
-
-    .publications .links a.btn:hover {
-        color: #172331;
     }
 }
