@@ -7,9 +7,16 @@
     {% for paper in site.data.publications.main %}
     <li>
       <article class="pub-card">
-        <div class="title">{{ paper.title | escape }}</div>
-        <div class="author">{{ paper.authors }}</div>
-        <div class="periodical">{{ paper.conference }}</div>
+        {% if paper.image %}
+        <a class="publication-image" href="{{ paper.image | relative_url }}" target="_blank" rel="noopener noreferrer" aria-label="View figure for {{ paper.title | escape }}">
+          <img src="{{ paper.image | relative_url }}" alt="{{ paper.image_alt | escape }}" width="{{ paper.image_width }}" height="{{ paper.image_height }}" loading="lazy" decoding="async">
+        </a>
+        {% endif %}
+        <div class="publication-content">
+          <div class="title">{{ paper.title | escape }}</div>
+          <div class="author">{{ paper.authors }}</div>
+          <div class="periodical">{{ paper.conference }}</div>
+        </div>
       </article>
     </li>
     {% endfor %}
