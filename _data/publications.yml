@@ -32,7 +32,7 @@ main:
     image_figure: "Figure 3"
     authors:  "Yulin Luo*, <strong class='author-self'>Hao Chen*†</strong>, Zhuangzhe Wu*, Bowen Sui*, Jiaming Liu*†, Chenyang Gu, Zhuoyang Liu, Qiuxuan Feng, Jiale Yu, Shuo Gu, Peng Jia, Pheng-Ann Heng, Shanghang Zhang"
     conference: "<strong class='publication-venue'>ACMMM 2026</strong>"
-    pdf: https://arxiv.org/abs/2603.15618
+    pdf: https://arxiv.org/pdf/2603.15618
     code: https://deepvision-vla.github.io/
     page: https://deepvision-vla.github.io/
 
@@ -45,7 +45,7 @@ main:
     image_figure: "Figure 2"
     authors:  "Zhuoyang Liu*, Jiaming Liu*†, <strong class='author-self'>Hao Chen*</strong>, Ziyu Guo, Chengkai Hou, Chenyang Gu, Jiale Yu, Xiangju Mi, Renrui Zhang, Zhengping Che, Jian Tang, Pheng-Ann Heng, Shanghang Zhang"
     conference: "<strong class='publication-venue'>ICML 2026</strong> <strong class='publication-venue'>(Spotlight)</strong>"
-    pdf: https://arxiv.org/abs/2601.05248
+    pdf: https://arxiv.org/pdf/2601.05248
     code: https://github.com/ZhuoyangLiu2005/last0
     page: https://vla-last0.github.io/
 
@@ -58,7 +58,7 @@ main:
     image_figure: "Figure 2"
     authors:  "Chenyang Gu*, Jiaming Liu*†, <strong class='author-self'>Hao Chen*†</strong>, Runzhong Huang*, Qingpo Wuwu, Zhuoyang Liu, Xiaoqi Li, Ying Li, Renrui Zhang, Peng Jia, Pheng-Ann Heng, Shanghang Zhang"
     conference: "<strong class='publication-venue'>CVPR 2026</strong>"
-    pdf: https://arxiv.org/abs/2512.02013
+    pdf: https://arxiv.org/pdf/2512.02013
     code: https://sites.google.com/view/maunalvla/
     page: https://sites.google.com/view/maunalvla/
 
@@ -71,7 +71,7 @@ main:
     image_figure: "Figure 2"
     authors: "Jiaming Liu*, <strong class='author-self'>Hao Chen*</strong>, Pengju An, Zhuoyang Liu, Renrui Zhang, Chenyang Gu, Xiaoqi Li, Ziyu Guo, Sixiang Chen, Mengzhen Liu, Chengkai Hou, Mengdi Zhao, KC Zhou, Pheng-Ann Heng, Shanghang Zhang"
     conference: "<strong class='publication-venue'>ICLR 2026</strong>"
-    pdf: https://arxiv.org/pdf/2503.10631?
+    pdf: https://arxiv.org/pdf/2503.10631
     code: https://github.com/PKU-HMI-Lab/Hybrid-VLA
     page: https://hybrid-vla.github.io/
 
@@ -97,7 +97,7 @@ main:
     image_figure: "Figure 4"
     authors: "Zhenghao Xing*, <strong class='author-self'>Hao Chen*</strong>, Binzhu Xie, Jiaqi Xu, Ziyu Guo, Xuemiao Xu, Jianye Hao, Chi-Wing Fu, Xiaowei Hu, Pheng-Ann Heng"
     conference: "<strong class='publication-venue'>CVPR 2025</strong>"
-    pdf: https://chen-h01.github.io/
+    pdf: https://cvpr.thecvf.com/virtual/2025/poster/35198
     code: https://github.com/HarryHsing/EchoTraffic
 
   - title: "SciVerse: Unveiling the Knowledge Comprehension and Visual Reasoning of LMMs on Multi-modal Scientific Problems"
@@ -109,7 +109,7 @@ main:
     image_figure: "Figure 1"
     authors: "Ziyu Guo*, Ray Zhang*, <strong class='author-self'>Hao Chen*</strong>, Jialin* Gao*, Dongzhi Jiang, Jiaze Wang, Pheng-Ann Heng"
     conference: "<strong class='publication-venue'>ACL 2025</strong>"
-    pdf: https://arxiv.org/pdf/2503.10627?
+    pdf: https://arxiv.org/pdf/2503.10627
     page: https://sciverse-cuhk.github.io/
 
   - title: "SignVTCL: Multi-Modal Continuous Sign Language Recognition Enhanced by Visual-Textual Contrastive Learning"
@@ -132,7 +132,7 @@ main:
     image_figure: "Figure 1"
     authors: "<strong class='author-self'>Hao Chen</strong>, Jiaze Wang, Kun Shao, Furui Liu, Jianye Hao, Chenyong Guan, Guangyong Chen, Pheng-Ann Heng"
     conference: "<strong class='publication-venue'>ICCV 2023</strong>"
-    pdf: https://openaccess.thecvf.com/content/ICCV2023/papers/Chen_Traj-MAE_Masked_Autoencoders_for_Trajectory_Prediction_ICCV_2023_paper.pdf
+    pdf: https://arxiv.org/pdf/2303.06697
     page: https://jiazewang.com/projects/trajmae.html
 
   - title: "Leaping Beyond the Teacher via Reinforced On-Policy Distillation for Robotic Manipulation"

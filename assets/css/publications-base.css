@@ -52,7 +52,7 @@
     background: #ffffff;
 }
 
-.publications .publication-image:focus-visible {
+.publications a:focus-visible {
     outline: 2px solid var(--pub-accent);
     outline-offset: 4px;
 }
@@ -81,6 +81,18 @@
     font-weight: 600;
     line-height: 1.35;
     overflow-wrap: anywhere;
+}
+
+.publications .title a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.publications .title a:hover,
+.publications .title a:focus-visible {
+    color: var(--pub-accent);
+    text-decoration: underline;
+    text-underline-offset: 3px;
 }
 
 .publications .author {

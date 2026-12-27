@@ -13,7 +13,13 @@
         </a>
         {% endif %}
         <div class="publication-content">
-          <div class="title">{{ paper.title | escape }}</div>
+          <div class="title">
+            {% if paper.pdf %}
+            <a href="{{ paper.pdf | escape }}" target="_blank" rel="noopener noreferrer">{{ paper.title | escape }}</a>
+            {% else %}
+            {{ paper.title | escape }}
+            {% endif %}
+          </div>
           <div class="author">{{ paper.authors }}</div>
           <div class="periodical">{{ paper.conference }}</div>
         </div>
